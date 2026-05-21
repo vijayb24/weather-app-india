@@ -1,0 +1,10 @@
+{
+  "Tamil Nadu": {
+    "Chennai": { "lat": 13.0827, "lon": 80.2707 },
+    "Coimbatore": { "lat": 11.0168, "lon": 76.9558 }
+  },
+  "Karnataka": {
+    "Bengaluru": { "lat": 12.9716, "lon": 77.5946 },
+    "Mysuru": { "lat": 12.2958, "lon": 76.6394 }
+  }
+}
